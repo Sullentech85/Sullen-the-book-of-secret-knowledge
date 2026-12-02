@@ -4601,3 +4601,14 @@ shell> GetASN 1.1.1.1
 shell> GetASN 0.0.0.0
 Unsuccessful ASN gathering.
 ```
+
+##### :black_small_square: Local Development & Backup Additions (2026)
+
+<p>
+&nbsp;&nbsp; <a href="https://github.com/devcontainers/cli"><b>Dev Containers CLI</b></a> - reproducible local development environments.<br>
+&nbsp;&nbsp; <a href="https://github.com/direnv/direnv"><b>direnv</b></a> - per-directory environment variables.<br>
+&nbsp;&nbsp; <a href="https://github.com/restic/restic"><b>restic</b></a> - fast, secure backup program.<br>
+&nbsp;&nbsp; <a href="https://github.com/borgbackup/borg"><b>BorgBackup</b></a> - deduplicating backup program.<br>
+&nbsp;&nbsp; <a href="https://github.com/kopia/kopia"><b>Kopia</b></a> - fast and secure open-source backup.<br>
+</p>
+
