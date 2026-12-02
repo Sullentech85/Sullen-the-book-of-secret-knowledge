@@ -965,6 +965,18 @@ performance of any of your sites from across the globe.<br>
 </p>
 
 
+##### :black_small_square: Lab Essentials Additions (2026)
+
+<p>
+&nbsp;&nbsp; <a href="https://github.com/containers/podman"><b>Podman</b></a> - daemonless container engine.<br>
+&nbsp;&nbsp; <a href="https://github.com/docker/compose"><b>Docker Compose</b></a> - multi-container application definitions.<br>
+&nbsp;&nbsp; <a href="https://github.com/k3s-io/k3s"><b>K3s</b></a> - lightweight Kubernetes.<br>
+&nbsp;&nbsp; <a href="https://github.com/prometheus/prometheus"><b>Prometheus</b></a> - monitoring and alerting.<br>
+&nbsp;&nbsp; <a href="https://github.com/grafana/grafana"><b>Grafana</b></a> - observability dashboards.<br>
+&nbsp;&nbsp; <a href="https://github.com/open-telemetry/opentelemetry-collector"><b>OpenTelemetry Collector</b></a> - telemetry collection and processing.<br>
+</p>
+
+
 ##### :black_small_square: Shell/Command line
 
 <p>
