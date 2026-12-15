@@ -969,8 +969,7 @@ performance of any of your sites from across the globe.<br>
 
 <p>
 &nbsp;&nbsp; <a href="https://github.com/prometheus/node_exporter"><b>node_exporter</b></a> - Prometheus exporter for machine metrics.<br>
-&nbsp;&nbsp; <a href="https://github.com/grafana/loki"><b>Loki</b></a> - log aggregation system.<br>
-&nbsp;&nbsp; <a href="https://github.com/restic/restic"><b>restic</b></a> - fast, secure backup (already listed elsewhere; kept for lab support).<br>
+&nbsp;&nbsp; <a href="https://github.com/restic/restic"><b>restic</b></a> - fast, secure backup program.<br>
 </p>
 
 
