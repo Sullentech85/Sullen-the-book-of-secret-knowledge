@@ -965,6 +965,14 @@ performance of any of your sites from across the globe.<br>
 </p>
 
 
+##### :black_small_square: Observability & Backup Support (2026)
+
+<p>
+&nbsp;&nbsp; <a href="https://github.com/prometheus/node_exporter"><b>node_exporter</b></a> - Prometheus exporter for machine metrics.<br>
+&nbsp;&nbsp; <a href="https://github.com/restic/restic"><b>restic</b></a> - fast, secure backup program.<br>
+</p>
+
+
 ##### :black_small_square: Shell/Command line
 
 <p>
