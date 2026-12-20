@@ -1823,7 +1823,7 @@ See the companion coursework repo for stage guides and mission stubs that point 
 
 ## Table of Contents
 
-*See the 6-Layer Learning Path index later in this file for layer groupings.*
+*See the [6-Layer Learning Path index](#6-layer-learning-path-companion-index) for layer groupings.*
 
 
   * [terminal](#tool-terminal)
