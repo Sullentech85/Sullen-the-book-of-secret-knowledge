@@ -110,6 +110,7 @@ Only main chapters:
 - **[Shell One-liners](#shell-one-liners-toc)**
 - **[Shell Tricks](#shell-tricks-toc)**
 - **[Shell Functions](#shell-functions-toc)**
+- **[6-Layer Learning Path (Companion Index)](#6-layer-learning-path-companion-index)**
 
 ## :trident: &nbsp;The Book of Secret Knowledge (Chapters)
 
