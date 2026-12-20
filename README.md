@@ -1791,7 +1791,6 @@ text :arrow_left: encoded
 
 #### Shell One-liners &nbsp;[<sup>[TOC]</sup>](#anger-table-of-contents)
 
-###
 ## 6-Layer Learning Path (Companion Index)
 
 This index groups tools already in the Book into a coherent beginner-to-intermediate path.  
